@@ -1,0 +1,17 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  docs-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check required skill docs
+        run: |
+          test -f README.md
+          test -f SKILL.md
+          grep -q "Notion" README.md
+          grep -q "IELTS" SKILL.md

@@ -98,6 +98,8 @@ IELETS                          ← workspace 顶级页面（注：原作就这�
 
 > 💡 如果你已有自己的题库结构但跟这个不一样，改 [SKILL.md](./SKILL.md) 里 `Notion 题库结构` 一节，Claude 会根据 skill 文档来定位。
 
+更完整的字段说明、脱敏 demo 和常见失败场景见 [`NOTION_SCHEMA.md`](./NOTION_SCHEMA.md)。仓库不分发 Cambridge IELTS 真题文本或图片；请只在你自己的私有 Notion 工作区中使用合法获得的材料。
+
 ## 🎨 彩色批改色板
 
 写回 Notion 时的颜色规范（也可以在 [SKILL.md](./SKILL.md) 里找到完整表格）：
